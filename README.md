@@ -36,6 +36,7 @@ Solutions to the notebook exercises are in [`Solutions/`](Solutions/):
 
 ---
 
+Please notice that this repository is not final and will be updated and completed in the future.
 If you have any questions or would like to report any typos or errors, please send an email to vincenzo.zimbardo@unipr.it
 
 ## Setup
