@@ -34,6 +34,10 @@ Solutions to the notebook exercises are in [`Solutions/`](Solutions/):
 - [topic 3](Solutions/03_monte_carlo_methods_solutions.ipynb)
 - [topic 4](Solutions/04_variance_reduction_solutions.ipynb)
 
+---
+
+If you have any questions or would like to report any typos or errors, please send an email to vincenzo.zimbardo@unipr.it
+
 ## Setup
 
 All the material runs in a single conda environment defined in [`env.yml`](env.yml):
