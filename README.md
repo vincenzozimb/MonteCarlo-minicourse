@@ -5,6 +5,8 @@ Course on "Metodi Probabilistici per la Fisica", prof. Pietro Rotondo, bachelor 
 
 ## Contents
 
+The handwritten notes are in the file [MCMC-lectures.pdf](MCMC-lectures.pdf)
+
 One folder per topic, in suggested order. Each folder contains theory notes
 (`.md`). Topics 1–4 also have a companion notebook (`.ipynb`), and those of
 topics 2–4 end with exercises. Topic 6 has the notebook used in the lecture.
