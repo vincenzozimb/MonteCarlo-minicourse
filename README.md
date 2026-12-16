@@ -1,5 +1,6 @@
 # MonteCarlo-minicourse
-Material for two lectures on Monte Carlo methods.
+Material a minicourse on Monte Carlo methods. 
+Course on "Metodi Probabilistici per la Fisica", prof. Pietro Rotondo, bachelor degree in Physics, University of Parma.
 
 ## Contents
 

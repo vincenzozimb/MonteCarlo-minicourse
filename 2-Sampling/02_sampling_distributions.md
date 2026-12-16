@@ -35,7 +35,7 @@ has CDF $F$.
 **Proof (one line).** $P(X \le x) = P(F^{-1}(U) \le x) = P(U \le F(x)) = F(x)$,
 where the last step uses $P(U \le t) = t$ for a uniform variable.
 
-**Observation.** The inverse transform sampling is valid for every random variable (also r.v. with zero probability gaps and discrete ones). The general proof requires only right continuity and non decreasing cgf. In the previous proof we considered the less general case for simplicity.
+**Observation.** The inverse transform sampling is valid for every random variable (also r.v. with zero probability gaps and discrete ones). The general proof requires only right continuity and non decreasing CDF. In the previous proof we considered the less general case for simplicity.
 
 **Picture.** Draw $U$ on the vertical axis of the plot of $F$, move horizontally
 until you hit the curve, read off $X$ on the horizontal axis. Where $F$ is steep
@@ -177,7 +177,7 @@ $g$ stays easy to sample.
 
 ### Mathematical proof
 
-See lecture notes
+See handwritten notes
 
 ### Limitations
 
